@@ -1,0 +1,88 @@
+/* Info Section */
+.info-section {
+    padding: 120px 50px 60px;
+    background: #fdfdfd;
+    color: #000;
+    display: flex;
+    justify-content: center;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    max-width: 1000px;
+}
+
+/* Each Card */
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 1s ease-in-out forwards;
+}
+
+.info-card:nth-child(2) {
+    flex-direction: row-reverse;
+}
+
+/* Image Styling */
+.info-card img {
+    width: 45%;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.info-card img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Text beside image */
+.info-text {
+    width: 50%;
+}
+
+.info-text h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #0c2d57;
+}
+
+.info-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .info-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-card img {
+        width: 90%;
+    }
+
+    .info-text {
+        width: 100%;
+    }
+}
